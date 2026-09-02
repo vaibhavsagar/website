@@ -13,4 +13,4 @@ If you'd like to get in touch, find me on
 [Twitter](https://twitter.com/vbhvsgr),
 [LinkedIn](https://linkedin.com/in/vaibhavsagar/),
 [Instagram](https://instagram.com/vbhvsgr/), or email me at the address listed
-in my résumé.
+in my [résumé](/resume).
