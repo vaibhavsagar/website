@@ -9,6 +9,8 @@ title: Talks
 - Where: ZuriHac 2026
 - [Slides](https://vaibhavsagar.com/presentations/how-to-stop-writing-haskell)
 
+[![Video](https://img.youtube.com/vi/2PebXEak24M/hqdefault.jpg)](https://www.youtube.com/watch?v=2PebXEak24M)
+
 #### SATisfying Answers to Difficult Problems!
 
 - Where: !!Con 2024
