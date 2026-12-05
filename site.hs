@@ -110,7 +110,7 @@ customPandocCompiler :: Compiler (Item String)
 customPandocCompiler =
     pandocCompilerWithTransform
         defaultHakyllReaderOptions
-        (defaultHakyllWriterOptions { writerHTMLMathMethod = MathJax "" })
+        (defaultHakyllWriterOptions { writerMathMethod = MathJax "" })
         ghcSyntaxHighlight
 
 cleanRoute, rootRoute, dateRoute, prependBlogRoute :: Routes
